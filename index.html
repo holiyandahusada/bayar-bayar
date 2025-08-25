@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link
+      as="style"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;600;700"
+      onload="this.rel='stylesheet'"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <title>BB - Claim Items</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style type="text/tailwindcss">
+      :root {
+        --red-100: #f87171;
+        --red-danger: #ef4444;
+        --primary-color: #0d80f2;
+        --primary-blue: #0d80f2;
+        --light-blue-bg: #e7f3ff;
+        --green-accent: #22c55e;
+        --border-color: #e5e7eb;
+        --text-primary: #111827;
+        --text-secondary: #6b7280;
+        --background-white: #ffffff;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .claim-drawer {
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease-in-out;
+      }
+      :root {
+        --primary-blue: #2563eb;
+        --secondary-blue: #dbeafe;
+        --highlight-green: #22c55e;
+        --warning-red: #ef4444;
+        --light-gray: #f9fafb;
+        --medium-gray: #e5e7eb;
+        --dark-gray: #4b5563;
+        --text-primary: #111827;
+        --text-secondary: #6b7280;
+      }
+      body {
+        font-family: 'Inter', 'Noto Sans', sans-serif;
+      }
+      .btn-primary {
+        background-color: var(--primary-blue);
+        color: white;
+        transition: background-color 0.2s;
+      }
+      .btn-primary:hover {
+        background-color: #1d4ed8; /* Tailwind's blue-700 */
+      }
+      .btn-secondary {
+        background-color: var(--light-gray);
+        color: var(--text-primary);
+        transition: background-color 0.2s;
+      }
+      .btn-secondary:hover {
+        background-color: #e5e7eb; /* Tailwind's gray-200 */
+      }
+      .btn-danger {
+        background-color: var(--warning-red);
+        color: white;
+        transition: background-color 0.2s;
+      }
+      .btn-danger:hover {
+        background-color: #dc2626; /* Tailwind's red-600 */
+      }
+      .form-input {
+        border: var(--dark-gray);
+        /* outline: none; */
+        transition: border-color 0.2s;
+      }
+      .form-input:focus {
+        border-color: var(--primary-blue);
+        box-shadow: 0 0 0 2px var(--primary-blue);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
